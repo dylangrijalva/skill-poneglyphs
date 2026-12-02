@@ -1,5 +1,5 @@
 # Skill Poneglyphs
 
-A personal, curated collections of agent skills written by myself, gathered from projects or open-source repositories , and other resources.
+A curated collection of agent skills for AI-assisted software engineering. It includes skills I wrote and skills I gathered from projects, open-source repositories, and other resources.
 
-I use most of these skills every day for rigorous AI-assisted engineering.
+I use most of these skills in my day-to-day engineering work. Browse the [skills directory](skills/) to explore the collection.
